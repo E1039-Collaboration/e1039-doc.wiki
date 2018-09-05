@@ -1,4 +1,4 @@
-Welcome to the seaquest-offline-doc wiki!
+Welcome to the E1039 wiki!
 
 
 * [Start up guide with an example](https://github.com/E1039-Collaboration/seaquest-offline-doc/wiki/Start-up-guide-with-an-example)
